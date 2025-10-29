@@ -1,0 +1,6 @@
+tunnel: binance-local
+credentials-file: ~/.cloudflared/binance-local.json
+ingress:
+  - hostname: sua-coisa.trycloudflare.com
+    service: http://localhost:3000
+  - service: http_status:404
